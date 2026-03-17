@@ -1,0 +1,6 @@
+log1 pass1 - Администратор
+log2 pass2 - Администратор
+log3 pass3 - Менеджер
+log4 pass4 - Менеджер
+log5 pass5 - Клиент
+log6 pass6 - Клиент

@@ -1,0 +1,7 @@
+﻿id;login;password_hash;role_id
+1;log1;pass1;1
+2;log2;pass2;2
+3;log3;pass3;3
+4;log4;pass4;4
+5;log5;pass5;5
+6;log6;pass6;6
